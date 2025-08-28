@@ -15,6 +15,6 @@ CREATE TABLE vehiculos
 INSERT INTO vehiculos (marca, modelo, color, placa) VALUES
 	('Toyota','Hilux','blanco','ABC-111'),
     ('Nissan','Frontier','negro','ABC-222'),
-    ('Kia','Sportage','rojo','ABC-333');
+    ('Kia','Sportage','rojo','ABC-333'); --comentario
 
-SELECT * FROM vehiculos;
+SELECT * FROM vehiculos; 
